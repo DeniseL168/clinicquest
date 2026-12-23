@@ -1,0 +1,276 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+.checkerboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+  background-image: linear-gradient(
+    45deg,
+    #4fe5ff 25%,
+    transparent 25%,
+    transparent 75%,
+    #1280ed 75%
+  ),
+  linear-gradient(
+    -45deg,
+    #1ed2f1 25%,
+    transparent 25%,
+    transparent 75%,
+    #12dc98 75%
+  );
+  background-size: 60px 60px;
+  background-repeat: repeat;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 1400px;
+}
+
+#center {
+  width: 100%;
+  height: 50px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: solid 2px rgb(105, 210, 231);
+  justify-content: center; /* Horizontally center */
+  align-items: center; /* Vertically center */
+}
+
+#center2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  background-color: #ffffff;
+  border: solid 2px rgb(105, 210, 231);
+}
+
+#center3 {
+  width: 100%;
+  height: 50px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: solid 2px rgb(105, 210, 231);
+  justify-content: center; /* Horizontally center */
+  align-items: center; /* Vertically center */
+}
+
+#center4 {
+  width: calc(50% - 40px); /* Adjusted width to accommodate margin */
+  padding: 15px;
+  background-color: #ffffff;
+  border: solid 2px rgb(105, 210, 231);
+}
+
+.centered-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: justify;
+}
+h1{
+  margin-top: 0px;
+  font-size: 40px;
+}
+h2{
+  margin-top: -20px;
+}
+p {
+  font-size: 25px;
+  margin-top: 0px;
+}
+
+p4 {
+  font-size: 30px;
+  width: 100%;
+}
+p6 {
+  font-size: 25px;
+  color: red;
+  margin-top: 0px;
+}
+a {
+  display: inline-block;
+  cursor: pointer;
+  color: rgb(113, 216, 223);
+  text-decoration: underline;
+  font-size: 20px; 
+  font-weight: bold; /* Make the text bold */
+}
+
+a.box-link {
+
+  font-family: "Comic Sans MS", cursive; /* Setting the font family */
+  font-size: 20px; /* Adjusted font size for better readability */
+  display: inline-block;
+  cursor: pointer;
+  color:  rgb(61, 178, 186); /* Change the color to blue */
+  text-decoration: underline;
+  font-weight: bold; /* Make the text bold */
+}
+.box-link:hover {
+  color:rgb(66, 171, 134);
+}
+img {
+  max-width: 50%; /* Adjusted to ensure the image fits its container */
+  height: auto;
+}
+
+.box a {
+  background-color: rgb(43, 213, 225);
+  width: 400px;
+  height: 60px;
+  color: white;
+  cursor: pointer;
+  border: double 8px rgb(255, 255, 255);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 25px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.4);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal .content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 2px solid #888;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 4px;
+  position: relative;
+  box-shadow: 0 0 0 10px rgba(255, 255, 255, 1); /* White space between the box and the border */
+}
+
+
+.box-close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+
+}
+
+.box-close:hover,
+.box-close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal:target {
+  display: flex;
+  visibility: visible;
+  opacity: 1;
+}
+
+.homebutton, .nextbutton {
+  background-color: rgb(43, 213, 225);
+  width: 400px;
+  height: 60px;
+  color: white;
+  cursor: pointer;
+  border: double 8px rgb(255, 255, 255);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 25px
+}
+.homebutton:hover, .nextbutton:hover {
+  background-color: rgb(101, 238, 204);
+  width: 400px;
+  height: 60px;
+  color: white;
+  cursor: pointer;
+  border: double 8px rgb(255, 255, 255);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 25px
+}
+button{
+  background-color: rgb(43, 213, 225);
+  width: 100%;
+  height: 100%;
+  color: white;
+  cursor: pointer;
+  border: double 8px rgb(255, 255, 255);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 25px
+}
+button:hover {
+  background-color: rgb(101, 238, 204);
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  color: white;
+  cursor: pointer;
+  border: double 8px rgb(255, 255, 255);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 25px
+}
+.amcbutton, .bmcbutton, .cmcbutton, .dmcbutton, .emcbutton {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(233, 254, 255);
+  border: double 5px rgb(139, 204, 213);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+
+}
+.amcbutton:hover, .bmcbutton:hover, .cmcbutton:hover, .dmcbutton:hover, .emcbutton:hover {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(255, 255, 255);
+  border: double 5px rgb(71, 176, 190);
+  border-radius: 5px;
+  font-family: "Comic Sans MS", cursive;
+
+}
+.treatment-options {
+  display: flex;
+  margin-top: 10PX;
+}
+
+.treatment-options a {
+  display: inline-block;
+  margin-right: 10px; /* Adjust the spacing between options */
+}
+
+.treatment {
+  display: flex;
+  flex-direction: column;
+}
